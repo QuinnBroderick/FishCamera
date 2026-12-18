@@ -2,6 +2,21 @@
 
 [View the Fish Cam](https://fishcam.quinnsfishcam.com)
 
+### Live Demo
+
+**Username:** quinn
+
+**Password:** fishcam42
+
+The login is implemented using client-side JavaScript
+and is intended for demonstration purposes only,
+not secure authentication.
+
+Public access is periodically disabled to minimize
+security risks associated with exposing services
+on my home network. The live feed may therefore
+not always be available.
+
 I built this project so I could check on my fish tank when I'm away from home. It uses an ESP32-CAM mounted inside a modified GoPro case to help keep water away from the electronics. The camera connects to Wi-Fi and streams video to a website I host on an old HP Z600 running Xubuntu.
 
 What started as a simple camera project turned into a way to learn more about embedded systems, web development, Linux, and networking.
