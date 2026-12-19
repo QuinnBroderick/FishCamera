@@ -51,7 +51,9 @@ with a wired power connection.
 
 The ESP32-CAM runs firmware based on Espressif's Arduino `CameraWebServer` example. It connects to my local Wi-Fi network and provides a video stream along with endpoints for camera settings and status.
 
-I made a separate website in HTML, CSS, and JavaScript instead of using the ESP32's default web interface. The site can:
+I made a separate website in HTML, CSS, and JavaScript instead of using the ESP32's default web interface.I built a separate website using HTML, CSS, and JavaScript, including a sign-in page and integration with the camera interface. I used AI assistance primarily for implementing the video streaming portion, which I then reviewed, modified, and integrated into the website.
+
+The site can:
 
 - Start and stop the live MJPEG stream
 - Change resolution between QVGA, VGA, SVGA, and XGA
@@ -68,8 +70,6 @@ To access the camera away from home, I configured port forwarding on my router, 
 - `FishCamera/FishCam/` — ESP32-CAM firmware and camera setup
 - `site/` — HTML, CSS, and JavaScript for the viewer and login page
 - `nginx/` — NGINX configuration used to host the site and forward camera requests
-
-Only the website files are copied into NGINX's public web directory. The rest of the project stays in the development folder.
 
 Only the website files are copied into NGINX's public web directory. The rest of the project stays in the development folder.
 
